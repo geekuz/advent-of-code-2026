@@ -1,0 +1,12 @@
+target/
+.idea/
+.vscode/
+*.iml
+.DS_Store
+
+# Personal Advent of Code data
+inputs/*.txt
+.env
+.env.*
+!.env.example
+session.txt
